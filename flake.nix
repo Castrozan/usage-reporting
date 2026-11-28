@@ -34,7 +34,12 @@
           publishers =
             pkgs.runCommand "usage-reporting-publisher-tests"
               {
-                nativeBuildInputs = [ pkgs.python312Packages.pytest ];
+                nativeBuildInputs = [
+                  (pkgs.python312.withPackages (packages: [
+                    packages.hypothesis
+                    packages.pytest
+                  ]))
+                ];
               }
               ''
                 cp -r ${./publishers} publishers
