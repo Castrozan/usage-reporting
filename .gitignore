@@ -1,0 +1,6 @@
+/collector/target/
+/result
+/result-*
+/.hypothesis/
+/.pytest_cache/
+__pycache__/
