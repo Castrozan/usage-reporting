@@ -1,0 +1,9 @@
+{
+  "surfaces": [
+    {
+      "name": "usage-reporting",
+      "kind": "unrequested-changes",
+      "paths": [".", ":!*.lock", ":!package-lock.json"]
+    }
+  ]
+}
